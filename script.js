@@ -1,5 +1,5 @@
 // ---- Owner WhatsApp number: country code + number, no + sign ----
-var OWNER="9908845834";
+var OWNER="+919908845834";
 document.getElementById("waFloat").href="https://wa.me/"+OWNER+"?text="+encodeURIComponent("Hello Anji Events, I would like to enquire about decoration services.");
 
 
